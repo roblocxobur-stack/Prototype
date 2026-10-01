@@ -1,2 +1,0 @@
-# Prototype
-triple I Prototype
